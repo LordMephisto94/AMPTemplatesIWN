@@ -1,37 +1,37 @@
 [
     {
         "ConfigFile": "Configs/ServerConfig.json",
-        "AutoMap": true,
-        "ConfigType": "json"
+        "ConfigType": "json",
+        "AutoMap": true
     },
     {
         "ConfigFile": "Configs/WhitelistConfig.json",
-        "AutoMap": true,
-        "ConfigType": "json"
+        "ConfigType": "json",
+        "AutoMap": true
     },
     {
         "ConfigFile": "Configs/ServerBrowserConfig.json",
-        "AutoMap": true,
-        "ConfigType": "json"
+        "ConfigType": "json",
+        "AutoMap": true
     },
     {
         "ConfigFile": "Configs/ChatConfig.json",
-        "AutoMap": true,
-        "ConfigType": "json"
+        "ConfigType": "json",
+        "AutoMap": true
     },
     {
         "ConfigFile": "Configs/BackupConfig.json",
-        "AutoMap": true,
-        "ConfigType": "json"
+        "ConfigType": "json",
+        "AutoMap": true
     },
     {
         "ConfigFile": "Configs/ActionConfig.json",
-        "AutoMap": true,
-        "ConfigType": "json"
+        "ConfigType": "json",
+        "AutoMap": true
     },
     {
         "ConfigFile": "Configs/RoadConfig.json",
-        "AutoMap": true,
-        "ConfigType": "json"
+        "ConfigType": "json",
+        "AutoMap": true
     }
 ]
