@@ -19,7 +19,7 @@
         "Keywords": "",
         "FieldName": "$ApplicationIPBinding",
         "InputType": "text",
-        "Hidden": true,
+        "Hidden": false,
         "ParamFieldName": "$.IP",
         "IncludeInCommandLine": false,
         "EnumValues": {}
